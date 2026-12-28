@@ -1,0 +1,5 @@
+fields:
+  - name: item_id
+    required: true
+  - name: label
+    required: false
